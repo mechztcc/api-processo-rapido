@@ -1,6 +1,14 @@
-{
-  "nome": "Maria",
-  "email": "maria@example.com",
-  "dataNascimento": "2000-01-01",
-  "matricula": "20251234"
-}
+[
+  {
+    "nome": "Maria",
+    "email": "maria@example.com",
+    "dataNascimento": "2000-01-01",
+    "matricula": "20251234"
+  },
+  {
+    "nome": "Maria2",
+    "email": "maria@example.com",
+    "dataNascimento": "2000-01-01",
+    "matricula": "20251234"
+  }
+]
